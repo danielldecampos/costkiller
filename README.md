@@ -123,8 +123,3 @@ Todo corre bajo el principio de read-only access salvo que vos decidas lo contra
 - Modo “Terminator”: borrar recursos bajo ciertas condiciones
 
 ---
-
-## 🧠 Autor
-
-Proyecto creado por @ddecampos como demostración técnica DevOps
-✨ Inspirado en el caos presupuestario de las startups
