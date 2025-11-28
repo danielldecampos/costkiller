@@ -1,0 +1,143 @@
+{
+  "timestamp": "2025-11-28T19:22:58.933677",
+  "unused_resources": [
+    {
+      "id": "i-011e36fbf015b8e88",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-0aa7b82ba1764158e",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-0f74368be6389dcdb",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-095fae3536a110dfd",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-0b73ff0e99b74cb5e",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-08822de40c9d235ad",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-0543efb0e962f02de",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-003108cb11c2cf82b",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-01ebecd78f8221d9c",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-0be800af2817d0ca1",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-087a2bfa6270764fb",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-05d2dc80087b6ba9f",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "i-07bb1ced31499a640",
+      "type": "EC2",
+      "reason": "Instance is stopped",
+      "estimated_monthly_cost_usd": 10
+    },
+    {
+      "id": "aws-athena-query-results-644141447838-us-east-1-2810rhci",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "aws-athena-query-results-644141447838-us-east-1-ai29z7yu",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "caba-piba-dl-glue-shuffle-manager",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "container-athena-analysis",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "create-typ-analisis",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "destino-dev-sdu",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "gbca-dl-sdu-cross-replication-bucket-test-dev",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "gbca-dl-sdu-cross-replication-test-bucket-dev",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "gcba-ssia-dggda-jefatura-datalake-bucket",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    },
+    {
+      "id": "piba-data-quality-dev",
+      "type": "S3",
+      "reason": "Bucket is empty",
+      "estimated_monthly_cost_usd": 0.01
+    }
+  ]
+}
